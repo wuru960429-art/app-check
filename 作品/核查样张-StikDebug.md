@@ -15,7 +15,7 @@
 ## 三、关键数据（逐项带来源链接）
 | 项目 | 数值 | 来源链接 |
 | --- | --- | --- |
-| 星数（GitHub stars） | 3375 | https://github.com/StikDebug/StikDebug |
+| 星数（GitHub stars） | 3376（核查于 2026-12-02） | https://github.com/StikDebug/StikDebug |
 | 许可证（license） | AGPL-3.0（GNU Affero GPL v3） | https://raw.githubusercontent.com/StikDebug/StikDebug/main/LICENSE |
 | 最近提交时间 | 2026-11-20 | https://github.com/StikDebug/StikDebug/commit/63713ea2100660dc7066ee0e8d962858026f97aa |
 | 最近版本/更新时间 | 3.2.2（2026-11-08 发布） | https://github.com/StikDebug/StikDebug/releases/tag/3.2.2 |
