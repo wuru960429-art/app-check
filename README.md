@@ -19,11 +19,11 @@
 
 | 对象 | 结论 | 文件 |
 | --- | --- | --- |
-| StikDebug（iOS JIT 启用器） | 部分可用（需签名；有签名服务则可纯手机装） | [作品/核查样张-StikDebug.md](作品/核查样张-StikDebug.md) |
-| LiveContainer（不真正安装也能跑 App） | 部分可用（14977 星、AGPL-3.0；只发 IPA，装它得靠 SideStore/AltStore，首次要电脑） | [作品/核查样张-LiveContainer.md](作品/核查样张-LiveContainer.md) |
-| SideStore（免 AltServer 的 AltStore 分支） | 部分可用（7858 星、AGPL-3.0；官方明确首次安装要电脑，装好后才能脱电脑） | [作品/核查样张-SideStore.md](作品/核查样张-SideStore.md) |
+| StikDebug（iOS JIT 启用器） | 需签名才可用（有签名服务则可纯手机装；免费 Apple ID 每 7 天重签） | [作品/核查样张-StikDebug.md](作品/核查样张-StikDebug.md) |
+| LiveContainer（不真正安装也能跑 App） | 需签名才可用（14977 星、AGPL-3.0；只发 IPA，装它得靠 SideStore/AltStore，首次要电脑） | [作品/核查样张-LiveContainer.md](作品/核查样张-LiveContainer.md) |
+| SideStore（免 AltServer 的 AltStore 分支） | 需签名才可用（7858 星、AGPL-3.0；官方明确首次安装要电脑，装好后才能脱电脑） | [作品/核查样张-SideStore.md](作品/核查样张-SideStore.md) |
 
-三份样张均核查于 2026-12-02，已用 GitHub 接口逐项复核。每份文件里都带核查日期和逐条来源链接；数据以该份标注的日期为准，过时不追认。
+三份样张核查于 2026-12-02，已用 GitHub 接口逐项复核。结论只用四类词：可用 / 需签名才可用 / 不可用 / 查不到。每份文件里都带核查日期和逐条来源链接；数据以该份标注的日期为准，过时不追认。
 
 ## 免费工具（拿去用，MIT）
 
