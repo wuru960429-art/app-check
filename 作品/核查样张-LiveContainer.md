@@ -9,7 +9,7 @@
 - 官方文档：https://livecontainer.github.io/docs/intro
 
 ## 二、结论（一句话）
-- 结论：☑ 部分可用（需签名；项目健康但只发 IPA，安装依赖 SideStore/AltStore，首次需电脑或付费签名服务）
+- 结论：☑ 需签名才可用（项目健康但只发 IPA，安装依赖 SideStore/AltStore，首次需电脑或付费签名服务）
 - 一句话说明：项目本身健康、活跃、可信，但**不在 App Store**，只能靠 SideStore/AltStore 签名侧载——免费 Apple ID 每 7 天重签一次且首次需电脑；用第三方付费签名服务则可纯手机装。它本身不解决「免电脑」问题。
 
 ## 三、关键数据（逐项带来源链接）
